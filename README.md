@@ -6,7 +6,12 @@
 
 *"If I'm interested in finding out how something works, then I build it."*
 
+CEO and co-founder of **[Anqarion](https://anqarion.com)** · [anqarion.com/aidenshoroz](https://anqarion.com/aidenshoroz)
+
 [![Linktree](https://img.shields.io/badge/Linktree-43E660?style=for-the-badge&logo=linktree&logoColor=black)](https://linktr.ee/aidnth14)
+[![Anqarion](https://img.shields.io/badge/Anqarion-CEO_%26_Co--founder-0a0a0a?style=for-the-badge)](https://anqarion.com/aidenshoroz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shafayet-islam-shoroz-a22405417/)
+[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://www.behance.net/aidenshoroz)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aidnth14/)
 
 </div>
